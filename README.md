@@ -14,7 +14,7 @@ Try `1`, `Demo`, `001`, `Basic` and `60` on separate lines. The first 50 GB are 
 
 ## Run from the repository root
 
-Use JDK 17 and Maven 3.9. This repository tracks some build output under `target/`. Run the example in a disposable clone if you want to keep your working tree clean.
+Use JDK 17 and Maven 3.9. Check `mvn -version` to confirm Maven is using JDK 17. The first build needs access to Maven Central.
 
 ```sh
 mvn clean test
